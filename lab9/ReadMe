@@ -1,1 +1,2 @@
-
+App with Concurrency & ProducerConsumer
+To run app you need to start both BankTransferTask and ProducerConsumerRingBufferTask files
